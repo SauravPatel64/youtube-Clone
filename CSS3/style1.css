@@ -1,0 +1,19 @@
+#face{
+  height: 400px;
+  width: 400px;
+  background-color: yellow;
+  box-shadow: 2px 2px 10px black;
+  border-radius:50%;
+  
+}
+
+#eye{
+  
+  margin-top: 20px;
+  display: inline-block;
+  background-color: green;
+}
+
+#eye1{
+  background-color: black;
+}
